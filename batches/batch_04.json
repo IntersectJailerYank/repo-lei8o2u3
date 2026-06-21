@@ -1,0 +1,302 @@
+[
+ {
+  "file": "akado.jpg",
+  "name": "АКАДО",
+  "alt": "AKADO",
+  "url": "https://www.akado.ru/"
+ },
+ {
+  "file": "akbmag-ru.jpg",
+  "name": "AkbMag",
+  "alt": "АкбМаг",
+  "url": "https://akbmag.ru/"
+ },
+ {
+  "file": "akiana.jpg",
+  "name": "Акиана",
+  "alt": "Akiana",
+  "url": "https://akiana.ru/"
+ },
+ {
+  "file": "akseum.jpg",
+  "name": "Аксеум",
+  "alt": "Akseum",
+  "url": "https://axeum.ru"
+ },
+ {
+  "file": "akson.jpg",
+  "name": "Аксон",
+  "alt": "Akson",
+  "url": "https://akson.ru/"
+ },
+ {
+  "file": "aktivnyy-grazhdanin.jpg",
+  "name": "Активный Гражданин",
+  "alt": "Aktivnyy Grazhdanin",
+  "url": "https://ag.mos.ru/home"
+ },
+ {
+  "file": "akvafor.jpg",
+  "name": "Аквафор",
+  "alt": "Akvafor",
+  "url": "https://shop.aquaphor.ru"
+ },
+ {
+  "file": "akvalink.jpg",
+  "name": "Аквалинк",
+  "alt": "Akvalink",
+  "url": "https://akvalink.ru"
+ },
+ {
+  "file": "akvamarin.jpg",
+  "name": "Аквамарин",
+  "alt": "Akvamarin",
+  "url": "https://hotel-aquamarin.ru/"
+ },
+ {
+  "file": "akvanet.jpg",
+  "name": "Акванет",
+  "alt": "Akvanet",
+  "url": "https://www.aquanet.ru"
+ },
+ {
+  "file": "akvapark-sochi.jpg",
+  "name": "Аквалоо",
+  "alt": "Akvaloo",
+  "url": "https://akvaloo.ru/"
+ },
+ {
+  "file": "akvapark_luzhniki.jpg",
+  "name": "Аквапарк Лужники",
+  "alt": "Akvapark Luzhniki",
+  "url": "https://aqua.luzhniki.ru/"
+ },
+ {
+  "file": "akvapark_ulyot.jpg",
+  "name": "Аквапарк Улёт",
+  "alt": "Akvapark Ulyot",
+  "url": "https://aquaulet.ru/"
+ },
+ {
+  "file": "alamode.jpg",
+  "name": "Alamode",
+  "alt": "Аламод",
+  "url": "https://alamode.ru/"
+ },
+ {
+  "file": "alamy.jpg",
+  "name": "Alamy",
+  "alt": "Алами",
+  "url": "https://www.alamy.com/"
+ },
+ {
+  "file": "albion-online.jpg",
+  "name": "Альбион Онлайн",
+  "alt": "Albion Online",
+  "url": "https://albiononline.com/"
+ },
+ {
+  "file": "albione.jpg",
+  "name": "Albione",
+  "alt": "Альбионе",
+  "url": "https://albione.ru"
+ },
+ {
+  "file": "albomix.jpg",
+  "name": "AlboMix",
+  "alt": "Альбомикс",
+  "url": "https://www.albomix.ru"
+ },
+ {
+  "file": "alendvic.jpg",
+  "name": "Алендвик",
+  "alt": "Alendvik",
+  "url": "https://alendvic.ru/"
+ },
+ {
+  "file": "alex-fitness.jpg",
+  "name": "Alex Fitness",
+  "alt": "Алекс Фитнес",
+  "url": "https://alexfitness.ru/"
+ },
+ {
+  "file": "alexander-bogdanov.jpg",
+  "name": "Alexander Bogdanov",
+  "alt": "Александр Богданов",
+  "url": "https://alexanderbogdanov.com"
+ },
+ {
+  "file": "alexandrinsky.jpg",
+  "name": "Александринский театр",
+  "alt": "Alexandrinskiy teatr",
+  "url": "https://alexandrinsky.ru/"
+ },
+ {
+  "file": "alfa-bank.jpg",
+  "name": "Альфа-Банк",
+  "alt": "Alfa-Bank",
+  "url": "https://alfabank.ru"
+ },
+ {
+  "file": "alfa-hotel.jpg",
+  "name": "Альфа Измайлово",
+  "alt": "Alfa Izmaylovo",
+  "url": "https://alfa-hotel.ru/"
+ },
+ {
+  "file": "alfa-parfume.jpg",
+  "name": "Альфа-Парфюм",
+  "alt": "Alfa Parfyum",
+  "url": "https://www.alfa-parfume.ru"
+ },
+ {
+  "file": "alfabank-investments.jpg",
+  "name": "Альфа-Банк Инвестиции",
+  "alt": "Alfa-Bank Investitsii",
+  "url": "https://alfabank.ru/make-money/investments/invest-online/"
+ },
+ {
+  "file": "alfaschool.jpg",
+  "name": "Alfa School",
+  "alt": "Альфа Скул",
+  "url": "https://alfaschool.ru/"
+ },
+ {
+  "file": "alfastrakhovanie.jpg",
+  "name": "АльфаСтрахование",
+  "alt": "AlfaStrakhovanie",
+  "url": "https://www.alfastrah.ru"
+ },
+ {
+  "file": "alibaba-cloud.jpg",
+  "name": "Alibaba Cloud",
+  "alt": "Алибаба Клауд",
+  "url": "https://www.alibabacloud.com"
+ },
+ {
+  "file": "alibaba.jpg",
+  "name": "Alibaba",
+  "alt": "Алибаба",
+  "url": "https://www.alibaba.com/"
+ },
+ {
+  "file": "alienbike.jpg",
+  "name": "Alienbike",
+  "alt": "Алиенбайк",
+  "url": "https://www.alienbike.ru"
+ },
+ {
+  "file": "aliexpress-moll.jpg",
+  "name": "TMALL",
+  "alt": "ТМАЛЛ",
+  "url": "https://aliexpress.ru"
+ },
+ {
+  "file": "alizaim.jpg",
+  "name": "АлиЗайм",
+  "alt": "AliZaym",
+  "url": null
+ },
+ {
+  "file": "all-bikes.jpg",
+  "name": "All bikes",
+  "alt": "Олл байкс",
+  "url": "https://all-bikes.ru"
+ },
+ {
+  "file": "all-my-gods.jpg",
+  "name": "All my Gods",
+  "alt": "Олл май годс",
+  "url": "https://idcgames.com/ru/all-my-gods/"
+ },
+ {
+  "file": "all_we_need.jpg",
+  "name": "All we need",
+  "alt": "Ол ви нид",
+  "url": "https://allweneed.ru"
+ },
+ {
+  "file": "alladaschool.jpg",
+  "name": "Allada School",
+  "alt": "Аллада Скул",
+  "url": "https://alladaschool.ru/"
+ },
+ {
+  "file": "allcables.jpg",
+  "name": "AllCables",
+  "alt": "Оллкейблс",
+  "url": "https://www.allcables.ru"
+ },
+ {
+  "file": "allergodom.jpg",
+  "name": "Аллергодом",
+  "alt": "Allergodom",
+  "url": "https://www.allergodom.ru/"
+ },
+ {
+  "file": "allfordj.jpg",
+  "name": "Allfordj",
+  "alt": "Оллфордж",
+  "url": "https://www.allfordj.ru/"
+ },
+ {
+  "file": "allo-pitstsa.jpg",
+  "name": "Алло Пицца",
+  "alt": "Allo Pizza",
+  "url": "https://allopizza.su/"
+ },
+ {
+  "file": "allody_onlayn.jpg",
+  "name": "Аллоды Онлайн",
+  "alt": "Allods Online",
+  "url": "https://allods.ru"
+ },
+ {
+  "file": "allsoft.jpg",
+  "name": "Allsoft",
+  "alt": "Оллсофт",
+  "url": "https://allsoft.ru/"
+ },
+ {
+  "file": "alltime.jpg",
+  "name": "AllTime",
+  "alt": "ОллТайм",
+  "url": "https://www.alltime.ru/"
+ },
+ {
+  "file": "allyur_parfyum.jpg",
+  "name": "Аллюр парфюм",
+  "alt": "Allure Parfum",
+  "url": "https://allureparfum.ru/"
+ },
+ {
+  "file": "almak_prokat.jpg",
+  "name": "Альмак Прокат",
+  "alt": "Almak Rent",
+  "url": "https://www.almak-prokat.ru/"
+ },
+ {
+  "file": "almaz-holding.jpg",
+  "name": "Алмаз-Холдинг",
+  "alt": "Almaz-Holding",
+  "url": "https://almazholding.ru"
+ },
+ {
+  "file": "almaz_sinema.jpg",
+  "name": "Алмаз Синема",
+  "alt": "Almaz Cinema",
+  "url": "https://almazcinema.com/"
+ },
+ {
+  "file": "almondshop.jpg",
+  "name": "AlmondShop",
+  "alt": "Алмонд Шоп",
+  "url": "https://www.almondshop.ru"
+ },
+ {
+  "file": "almosafer.jpg",
+  "name": "Almosafer",
+  "alt": "Альмосафер",
+  "url": "https://global.almosafer.com/en"
+ }
+]

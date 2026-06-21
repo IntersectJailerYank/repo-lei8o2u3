@@ -1,0 +1,302 @@
+[
+ {
+  "file": "tsappkk.jpg",
+  "name": "ЦАППКК",
+  "alt": "TSAPK",
+  "url": "https://appkk.ru"
+ },
+ {
+  "file": "tselevye_finansy.jpg",
+  "name": "Целевые Финансы",
+  "alt": "Tselevye Finansy",
+  "url": "https://celfin.ru/"
+ },
+ {
+  "file": "tsentr_tekhnicheskogo_oborudovaniya.jpg",
+  "name": "Центр Технического Оборудования",
+  "alt": "Tsentr Tekhnicheskogo Oborudovaniya",
+  "url": "https://centr-to.com/"
+ },
+ {
+  "file": "tsentr_zaymov.jpg",
+  "name": "Центр Займов",
+  "alt": "Tsentr Zaymov",
+  "url": "https://centrzaimov.ru/"
+ },
+ {
+  "file": "tsentr_zotov.jpg",
+  "name": "Центр Зотов",
+  "alt": "Tsentr Zotov",
+  "url": "https://centrezotov.ru/"
+ },
+ {
+  "file": "tserebro.jpg",
+  "name": "Церебро",
+  "alt": "Tserebro",
+  "url": "https://церебро.рф/"
+ },
+ {
+  "file": "tsian.jpg",
+  "name": "Циан",
+  "alt": "Сsian",
+  "url": "https://cian.ru"
+ },
+ {
+  "file": "tsirk_chelyabinsk.jpg",
+  "name": "Цирк Челябинск",
+  "alt": "Chelyabinsk Circus",
+  "url": "https://www.circus-chelyabinsk.ru/"
+ },
+ {
+  "file": "tsirk_ivanovo.jpg",
+  "name": "Цирк Иваново",
+  "alt": "Ivanovo Circus",
+  "url": "https://www.circus-ivanovo.ru/"
+ },
+ {
+  "file": "tsirk_kemerovo.jpg",
+  "name": "Цирк Кемерово",
+  "alt": "Kemerovo Circus",
+  "url": "https://www.circus-kemerovo.ru/"
+ },
+ {
+  "file": "tsirk_na_fontanke.jpg",
+  "name": "Цирк на Фонтанке",
+  "alt": "Fontanka Circus",
+  "url": "https://circus.spb.ru/"
+ },
+ {
+  "file": "tsirk_na_vode.jpg",
+  "name": "Цирк на воде",
+  "alt": "Tsirk on water",
+  "url": "https://www.aqua-circus.ru/"
+ },
+ {
+  "file": "tsirk_nikulina.jpg",
+  "name": "Цирк Никулина",
+  "alt": "Nikulin Circus",
+  "url": "https://circusnikulin.ru/"
+ },
+ {
+  "file": "tsirk_novosibirsk.jpg",
+  "name": "Цирк Новосибирск",
+  "alt": "Novosibirsk Circus",
+  "url": "https://www.circus-novosibirsk.ru/"
+ },
+ {
+  "file": "tsirk_rostov.jpg",
+  "name": "Цирк Ростов",
+  "alt": "Rostov Circus",
+  "url": "https://circus-rostov.ru/"
+ },
+ {
+  "file": "tsirk_ryazan.jpg",
+  "name": "Цирк Рязань",
+  "alt": "Ryazan Circus",
+  "url": "https://www.circus-ryazan.ru/"
+ },
+ {
+  "file": "tsirk_saratov.jpg",
+  "name": "Цирк Саратов",
+  "alt": "Saratov Circus",
+  "url": "https://www.circus-saratov.ru"
+ },
+ {
+  "file": "tsirk_sochi.jpg",
+  "name": "Цирк Сочи",
+  "alt": "Sochi Circus",
+  "url": "https://www.circus-sochi.ru"
+ },
+ {
+  "file": "tsirk_tyumen.jpg",
+  "name": "Цирк Тюмень",
+  "alt": "Tyumen Circus",
+  "url": "https://www.circus-tyumen.ru"
+ },
+ {
+  "file": "tsirk_v_avtovo.jpg",
+  "name": "Цирк в Автово",
+  "alt": "Tsirk v Avtovo",
+  "url": "https://www.circus-avtovo.ru/"
+ },
+ {
+  "file": "tsirk_yaroslavl.jpg",
+  "name": "Цирк Ярославль",
+  "alt": "Yaroslavl Circus",
+  "url": "https://circus-yaroslavl.ru"
+ },
+ {
+  "file": "tsmrt.jpg",
+  "name": "ЦМРТ",
+  "alt": "TsMRT",
+  "url": "https://cmrt.ru/"
+ },
+ {
+  "file": "tulskiy_tsirk.jpg",
+  "name": "Тульский цирк",
+  "alt": "Tula Circus",
+  "url": "https://www.circus-tula.ru/"
+ },
+ {
+  "file": "vasilchuki.jpg",
+  "name": "Vasilchuki",
+  "alt": "Васильчуки",
+  "url": "https://vasilchuki.group/"
+ },
+ {
+  "file": "vk_play.jpg",
+  "name": "VK Play",
+  "alt": "ВК Плей",
+  "url": "https://vkplay.ru/"
+ },
+ {
+  "file": "voronezhskiy_tsirk.jpg",
+  "name": "Воронежский цирк",
+  "alt": "Voronezh Circus",
+  "url": "https://circus-voronezh.ru/"
+ },
+ {
+  "file": "yandeks_apteki.jpg",
+  "name": "Яндекс Аптеки",
+  "alt": "Yandex Pharmacies",
+  "url": "https://apteki.yandex.ru/"
+ },
+ {
+  "file": "yandeks_oblako.jpg",
+  "name": "Яндекс Облако",
+  "alt": "Yandex Cloud",
+  "url": "https://yandex.cloud"
+ },
+ {
+  "file": "zhokey.jpg",
+  "name": "Жокей",
+  "alt": "Jockey",
+  "url": "https://www.coffeejockey.ru"
+ },
+ {
+  "file": "андерсон.jpg",
+  "name": "АндерСон",
+  "alt": "Anderson",
+  "url": "https://cafe-anderson.ru/"
+ },
+ {
+  "file": "биван.jpg",
+  "name": "Биван",
+  "alt": "Биван",
+  "url": "https://bivan.ru"
+ },
+ {
+  "file": "бизон_пицца.jpg",
+  "name": "Бизон пицца",
+  "alt": "Бизон пицца",
+  "url": "https://bizonpizza.ru/"
+ },
+ {
+  "file": "бирвайн.jpg",
+  "name": "Бирвайн",
+  "alt": "Бирвайн",
+  "url": "https://birwain.ru/"
+ },
+ {
+  "file": "биродром.jpg",
+  "name": "Биродром",
+  "alt": "Birodrom",
+  "url": "http://beerodrom.ru/"
+ },
+ {
+  "file": "битва_замков.jpg",
+  "name": "Битва замков",
+  "alt": "Bitva zamkov",
+  "url": "https://ru.casclash.com/"
+ },
+ {
+  "file": "битва_танков.jpg",
+  "name": "Битва Танков",
+  "alt": "Битва Танков",
+  "url": "https://promo.tanki.su/zasada_new"
+ },
+ {
+  "file": "бкз_октябрьский.jpg",
+  "name": "БКЗ Октябрьский",
+  "alt": "BKZ Oktyabrsky",
+  "url": "https://bkz.ru/"
+ },
+ {
+  "file": "бкс_инвестиции.jpg",
+  "name": "БКС Инвестиции",
+  "alt": "BKS Investitsii",
+  "url": "https://bcs.ru/"
+ },
+ {
+  "file": "блалакар.jpg",
+  "name": "БлаБлаКар",
+  "alt": "BlaBlaCar",
+  "url": "https://www.blablacar.ru/"
+ },
+ {
+  "file": "бланк_банк.jpg",
+  "name": "Бланк банк",
+  "alt": "Blank bank",
+  "url": "https://blanc.ru/"
+ },
+ {
+  "file": "блин_бери.jpg",
+  "name": "Блин Бери",
+  "alt": "Blin Beri",
+  "url": "https://блинбери.рф/"
+ },
+ {
+  "file": "блич.jpg",
+  "name": "Блич",
+  "alt": "Bleach",
+  "url": "https://vk.com/games/app4618838"
+ },
+ {
+  "file": "блок_страйк.jpg",
+  "name": "Блок Страйк",
+  "alt": "Block Strike",
+  "url": "https://vk.com/blockstrike"
+ },
+ {
+  "file": "блокпост.jpg",
+  "name": "БлокПОСТ",
+  "alt": "БлокПОСТ",
+  "url": "https://blok-post.ru"
+ },
+ {
+  "file": "боксдари.jpg",
+  "name": "БоксДари",
+  "alt": "BoksDari",
+  "url": "https://boxdari.ru/"
+ },
+ {
+  "file": "болт.jpg",
+  "name": "Болт",
+  "alt": "Bolt",
+  "url": "https://bolt.eu"
+ },
+ {
+  "file": "болтун.jpg",
+  "name": "Болтун",
+  "alt": "Boltun",
+  "url": "https://boltyn.ru/"
+ },
+ {
+  "file": "большая_страна.jpg",
+  "name": "Большая страна",
+  "alt": "Bolshaya strana",
+  "url": "https://bolshayastrana.com/"
+ },
+ {
+  "file": "большое_тв.jpg",
+  "name": "Большое ТВ",
+  "alt": "Bolshoe TV",
+  "url": "https://bolshoe.tv"
+ },
+ {
+  "file": "большой_театр.jpg",
+  "name": "Большой Театр",
+  "alt": "Bolshoy Teatr",
+  "url": "https://bolshoi.ru"
+ }
+]
